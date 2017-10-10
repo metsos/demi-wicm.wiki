@@ -104,8 +104,8 @@ Posts new flow manually
 * Error Response:
     * Code: 500 
     * Content : {“Did not complete”}
-* Sample Call: `curl  -x POST http://192.168.1.199:5000/api/v1/flows -d ‘{ "instance_id": “596k92”, "in_seg": “192.168.10.10/32”, "out_seg": “192.168.20.10/32”, "vims": [ { "port": “vim_one”, "order": 0 },{ "port": “vim_two”, "order": 1 } ] }’` 
-* Notes: “in_seg” and “out_seg” are siteA and siteB, or source and target
+* Sample Call: `curl -X POST http://192.168.1.203:5000/api/v1/flows  -H 'content-type: application/json'  -d '{ "instance_id": "tetst675", "in_seg": "192.168.10.10/32", "out_seg": "192.168.20.10/32", "vims": [{ "port": "pop1", "order": 0},{ "port": "pop2", "order": 1 }]}'` 
+* Notes: “in_seg” and “out_seg” are siteA and siteB, or source and target. Also, the instance ID should be a should be a short sequence of letters and/or numbers, not using any special characters, as VTN does not support that.  
 
 ### Retrieve Flow Set List 
 Retrieve a list of flows set previously (either by the OPB or manually) 
