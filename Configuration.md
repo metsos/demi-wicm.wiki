@@ -1,4 +1,4 @@
-#Configuration 
+# Configuration 
 In order to achieve functionality with the WICM Application, the following configuration steps must be done first. 
 
 ## Opendaylight and VTN Manager Configuration
